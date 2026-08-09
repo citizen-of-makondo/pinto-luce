@@ -1,0 +1,225 @@
+{
+  "currency": "Ft",
+  "note": {
+    "hu": "Az árak forintban értendők és az áfát tartalmazzák. A teljes itallap és a napi ajánlatok a helyszínen érhetők el.",
+    "en": "Prices are in Hungarian forint and include VAT. The full drinks list and daily specials are available in the restaurant."
+  },
+  "categories": [
+    {
+      "id": "falatok",
+      "name": { "hu": "Kis falatok", "en": "Small bites" },
+      "items": [
+        {
+          "name": { "hu": "Klasszikus húsgolyók", "en": "Classic meatballs" },
+          "desc": { "hu": "Hat mini húsgolyó lassan főtt, fűszeres paradicsomszószban.", "en": "Six mini meatballs in a slow-simmered tomato sauce." },
+          "price": 3390,
+          "tags": []
+        },
+        {
+          "name": { "hu": "Ropogós burgonyás-mozzarellagolyók", "en": "Crispy potato-mozzarella balls" },
+          "desc": { "hu": "Krémes mozzarellatöltelék fűszeres burgonyabundában, fokhagymás-tejfölös mártogatóssal (4 db).", "en": "Creamy mozzarella filling in a spiced potato crust, with garlic sour cream dip (4 pcs)." },
+          "price": 2990,
+          "tags": ["veg"]
+        },
+        {
+          "name": { "hu": "Spenótos-ricottás batyuk", "en": "Spinach-ricotta parcels" },
+          "desc": { "hu": "Négy töltött, ropogósra sütött batyu fokhagymás-tejfölös szósszal.", "en": "Four stuffed, crisp-fried parcels with garlic sour cream sauce." },
+          "price": 2890,
+          "tags": ["veg"]
+        },
+        {
+          "name": { "hu": "Csípős csirkés batyuk", "en": "Spicy chicken parcels" },
+          "desc": { "hu": "Négy töltött, ropogósra sütött batyu fokhagymás-tejfölös szósszal.", "en": "Four stuffed, crisp-fried parcels with garlic sour cream sauce." },
+          "price": 3190,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "leves",
+      "name": { "hu": "Leves", "en": "Soup" },
+      "items": [
+        {
+          "name": { "hu": "Gombakrémleves", "en": "Cream of mushroom" },
+          "desc": { "hu": "Selymes krémleves erdei gombákból, parmezános focacciával az igazi.", "en": "Silky cream soup of forest mushrooms — best with our parmesan focaccia." },
+          "price": 2590,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "salatak",
+      "name": { "hu": "Saláták", "en": "Salads" },
+      "items": [
+        {
+          "name": { "hu": "Quinoasaláta", "en": "Quinoa salad" },
+          "desc": { "hu": "Könnyű fehér quinoa petrezselyemmel, lilahagymával, uborkával, gránátalmával, citrommal és olívaolajjal.", "en": "Light white quinoa with parsley, red onion, cucumber, pomegranate, lemon and olive oil." },
+          "price": 3590,
+          "tags": ["veg"]
+        },
+        {
+          "name": { "hu": "Mozzarellasaláta", "en": "Mozzarella salad" },
+          "desc": { "hu": "Friss rukkola koktélparadicsommal, krémes mozzarellával, bazsalikomos pestóval és fenyőmaggal.", "en": "Fresh arugula with cherry tomatoes, creamy mozzarella, basil pesto and pine nuts." },
+          "price": 3890,
+          "tags": ["veg"]
+        }
+      ]
+    },
+    {
+      "id": "tesztak",
+      "name": { "hu": "Tészták", "en": "Pastas" },
+      "items": [
+        {
+          "name": { "hu": "Bolognese", "en": "Bolognese" },
+          "desc": { "hu": "Lassan főtt bolognai ragu széles pappardellén, ropogós parmezánchipsszel.", "en": "Slow-cooked Bolognese ragu over wide pappardelle, finished with crisp parmesan chips." },
+          "price": 5490,
+          "tags": ["popular"]
+        },
+        {
+          "name": { "hu": "Gluténmentes spaghetti bolognese", "en": "Gluten-free spaghetti Bolognese" },
+          "desc": { "hu": "A házi bolognai ragunk gluténmentes spagettivel.", "en": "Our house Bolognese ragu with gluten-free spaghetti." },
+          "price": 5490,
+          "tags": ["gf"]
+        },
+        {
+          "name": { "hu": "Csirkés Alfredo", "en": "Chicken Alfredo" },
+          "desc": { "hu": "Selymes tagliatelle fehérboros tejszínes szószban, gombával, brokkolival, szerecsendióval és csirkemellel.", "en": "Silky tagliatelle in a white-wine cream sauce with mushrooms, broccoli, nutmeg and chicken breast." },
+          "price": 4990,
+          "tags": []
+        },
+        {
+          "name": { "hu": "Pestós gnocchi", "en": "Pesto gnocchi" },
+          "desc": { "hu": "Gnocchi krémes bazsalikomos pestóban, aszalt paradicsommal és pirított fenyőmaggal.", "en": "Gnocchi in a creamy basil pesto, enriched with dried tomatoes and toasted pine nuts." },
+          "price": 4790,
+          "tags": ["veg"]
+        },
+        {
+          "name": { "hu": "Csípős garnélás spagetti", "en": "Spicy shrimp spaghetti" },
+          "desc": { "hu": "Spagetti csípős, fokhagymás rákszószban, fehérborral, koktélparadicsommal és zsenge garnélával.", "en": "Spaghetti in a spicy garlic crab sauce, lifted with white wine, cherry tomatoes and tender shrimp." },
+          "price": 6290,
+          "tags": ["popular", "spicy"]
+        },
+        {
+          "name": { "hu": "Spenótos-aszaltparadicsomos tészta", "en": "Spinach & sun-dried tomato pasta" },
+          "desc": { "hu": "Krémes spenótszósz aszaltparadicsom-darabokkal, tagliatellével.", "en": "Creamy spinach sauce with sun-dried tomato pieces and tagliatelle." },
+          "price": 4190,
+          "tags": ["veg"]
+        }
+      ]
+    },
+    {
+      "id": "pizzak",
+      "name": { "hu": "Pizzák", "en": "Pizzas" },
+      "items": [
+        {
+          "name": { "hu": "Focaccia", "en": "Focaccia" },
+          "desc": { "hu": "Pizza pane parmezánnal — levesek és saláták mellé ajánljuk.", "en": "Pizza pane with parmesan — recommended with soups and salads." },
+          "price": 1290,
+          "tags": ["veg"]
+        },
+        {
+          "name": { "hu": "Margherita", "en": "Margherita" },
+          "desc": { "hu": "San Marzano paradicsom, mozzarella, bazsalikom.", "en": "San Marzano tomato, mozzarella, basil." },
+          "price": 3990,
+          "tags": ["popular", "veg"]
+        },
+        {
+          "name": { "hu": "Gombás-sajtos pizza", "en": "Mushroom & cheese pizza" },
+          "desc": { "hu": "San Marzano paradicsom, mozzarella, gomba.", "en": "San Marzano tomato, mozzarella, mushroom." },
+          "price": 4290,
+          "tags": ["veg"]
+        },
+        {
+          "name": { "hu": "Diavola", "en": "Diavola" },
+          "desc": { "hu": "San Marzano paradicsom, mozzarella, csípős szalámi.", "en": "San Marzano tomato, mozzarella, spicy salami." },
+          "price": 4490,
+          "tags": ["spicy"]
+        },
+        {
+          "name": { "hu": "Vegetáriánus pizza", "en": "Vegetarian pizza" },
+          "desc": { "hu": "San Marzano paradicsom, mozzarella, idényzöldségek.", "en": "San Marzano tomato, mozzarella, seasonal vegetables." },
+          "price": 4490,
+          "tags": ["veg"]
+        },
+        {
+          "name": { "hu": "Prosciutto Cotto", "en": "Prosciutto Cotto" },
+          "desc": { "hu": "San Marzano paradicsom, mozzarella, cotto sonka, bazsalikom.", "en": "San Marzano tomato, mozzarella, cotto ham, basil." },
+          "price": 4890,
+          "tags": []
+        },
+        {
+          "name": { "hu": "Quattro Formaggi", "en": "Quattro Formaggi" },
+          "desc": { "hu": "Mozzarella, gorgonzola, füstölt sajt, parmezán, bazsalikom.", "en": "Mozzarella, gorgonzola, smoked cheese, parmesan, basil." },
+          "price": 4890,
+          "tags": ["veg"]
+        },
+        {
+          "name": { "hu": "Parme e Rucola", "en": "Parme e Rucola" },
+          "desc": { "hu": "San Marzano paradicsom, mozzarella, rukkola, pármai sonka, parmezán.", "en": "San Marzano tomato, mozzarella, arugula, Parma ham, parmesan." },
+          "price": 4990,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "foetelek",
+      "name": { "hu": "Főételek", "en": "Main courses" },
+      "items": [
+        {
+          "name": { "hu": "Rozéra sült kacsamell burgonyapürével", "en": "Rosé duck breast with mashed potatoes" },
+          "desc": { "hu": "Rozéra sült kacsamell házi vajas burgonyapürével, friss salátával és meggyes mártással.", "en": "Roasted duck breast with homemade buttery mashed potatoes, salad and a divine cherry sauce." },
+          "price": 6990,
+          "tags": ["popular"]
+        },
+        {
+          "name": { "hu": "Grillezett csirkemell édesburgonya-pürével", "en": "Grilled chicken breast with sweet potato mash" },
+          "desc": { "hu": "Grillezett csirkemell tárkonyos édesburgonya-pürével és friss salátával.", "en": "Grilled chicken breast with tarragon sweet potato purée and salad." },
+          "price": 4990,
+          "tags": []
+        },
+        {
+          "name": { "hu": "Fokhagymás garnéla mentás zöldborsópürével", "en": "Garlic shrimp with minted pea purée" },
+          "desc": { "hu": "Fokhagymás garnéla frissítő mentás zöldborsópürével.", "en": "Garlic shrimp with a refreshing minted green pea purée." },
+          "price": 6990,
+          "tags": ["popular"]
+        },
+        {
+          "name": { "hu": "Karfiolsteak fehérbabpürével", "en": "Cauliflower steak with white bean purée" },
+          "desc": { "hu": "Sült karfiolszeletek fehérbabpürével és friss salátával.", "en": "Fried cauliflower slices with white bean purée and salad." },
+          "price": 3990,
+          "tags": ["veg"]
+        }
+      ]
+    },
+    {
+      "id": "italok",
+      "name": { "hu": "Italok", "en": "Drinks" },
+      "items": [
+        {
+          "name": { "hu": "Peroni Nastro Azzurro 0,33 l", "en": "Peroni Nastro Azzurro 0.33 l" },
+          "desc": { "hu": "", "en": "" },
+          "price": 1490,
+          "tags": []
+        },
+        {
+          "name": { "hu": "Dreher Gold 0,33 l", "en": "Dreher Gold 0.33 l" },
+          "desc": { "hu": "", "en": "" },
+          "price": 1490,
+          "tags": []
+        },
+        {
+          "name": { "hu": "Coca-Cola / Coca-Cola Zero 0,33 l", "en": "Coca-Cola / Coca-Cola Zero 0.33 l" },
+          "desc": { "hu": "", "en": "" },
+          "price": 1190,
+          "tags": []
+        },
+        {
+          "name": { "hu": "NaturAqua szénsavas / mentes 0,33 l", "en": "NaturAqua sparkling / still 0.33 l" },
+          "desc": { "hu": "", "en": "" },
+          "price": 1190,
+          "tags": []
+        }
+      ]
+    }
+  ]
+}
